@@ -1,0 +1,8 @@
+{
+  "name": "درب النجاة ",
+  "description": "تطبيق مواقيت الصلاة والعد التنازلي للأذان واتجاه القبلة والتقويم الهجري",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

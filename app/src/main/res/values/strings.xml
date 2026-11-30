@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">درب النجاة</string>
+    <string name="tab_prayers">المواقيت</string>
+    <string name="tab_qibla">القبلة</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="next_prayer">الصلاة القادمة</string>
+    <string name="time_remaining">المتبقي على الأذان</string>
+    <string name="select_city">اختر المدينة</string>
+    <string name="detect_gps">تحديد موقعي تلقائياً</string>
+    <string name="notification_channel_name">تنبيهات مواقيت الصلاة</string>
+    <string name="notification_channel_desc">إشعارات وتنبيهات دخول أوقات الصلوات الخمس</string>
+    <string name="support_section_title">التواصل مع الدعم</string>
+    <string name="support_whatsapp_title">الدعم الفني عبر واتساب</string>
+    <string name="support_whatsapp_number">+963 994 688 489</string>
+    <string name="support_whatsapp_action">مراسلة عبر واتساب</string>
+    <string name="support_copy_number">نسخ الرقم</string>
+    <string name="tab_tasbeeh">السبحة</string>
+    <string name="suggest_section_title">اقتراح شيء جديد في التطبيق</string>
+    <string name="suggest_section_subtitle">شاركنا أفكارك ومقترحاتك لتطوير تطبيق درب النجاة</string>
+    <string name="suggest_add_button">إضافة اقتراح جديد</string>
+</resources>
